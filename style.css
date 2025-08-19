@@ -1,0 +1,9 @@
+h1{
+    color:rgb(140, 98, 42);
+}
+.login{
+    text-align: center;
+    place-content: center;
+    background-color: aquamarine;
+    height: 500px;
+}

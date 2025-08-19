@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('your-image.jpg'); /* Add your background image URL */
+    background-size: cover;
+    background-attachment: fixed; /* Keep the background image fixed */
+    background-color: rgba(244, 244, 244, 0.9); /* Use a semi-transparent background color */
+    margin: 0;
+    padding: 0;
+}
+
+.header-content {
+    background-color: #007BFF;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+}
+
+main {
+    padding: 20px;
+}
+
+.course-description, .enrollment {
+    background-color: rgba(255, 255, 255, 0.8);
+            border: 1px solid #e1e1e1;
+            border-radius: 4px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.course-description:hover, .enrollment:hover {
+    transform: scale(1.02);
+}
+
+h2 {
+    margin: 0 0 20px;
+    font-size: 24px;
+}
+
+p {
+    color: #333;
+    margin: 0 0 10px;
+}
+
+#progress {
+    color: #007BFF;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+button {
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:active {
+    background-color: #0056b3;
+    transform: scale(0.95);
+}

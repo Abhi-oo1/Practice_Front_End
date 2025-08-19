@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced JavaScript</title>
+    <link rel="stylesheet" type="text/css" href="s3.css">
+  <style>
+        body {
+            background-image: url('jsbg.jpg');
+            background-size: cover;
+        }
+        
+        /* Add custom styling for the "Key Questions" section */
+        .questions {
+            background-color: rgba(255, 255, 255, 0.8);
+            border: 1px solid #e1e1e1;
+            border-radius: 4px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            margin: 0 0 20px;
+            font-size: 24px;
+        }
+
+        ol {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 0 0 20px;
+        }
+
+        p {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Advanced JavaScript</h1>
+        </div>
+    </header>
+    <main>
+        <section class="course-description">
+            <h2>Course Description</h2>
+            <p>This course delves into advanced JavaScript concepts and techniques. You'll explore closures, promises, async/await, and more. Prepare to level up your JavaScript skills! This course is designed for intermediate and advanced developers who want to master JavaScript for modern web development.</p>
+        </section>
+        
+        <section class="enrollment">
+            <h2>Enroll in the Course</h2>
+            <p>Course Duration: 4 weeks</p>
+            <div id="enrollmentButtons">
+                <button id="enrollButton" onclick="toggleQuestions()">Enroll for Course</button>
+                <button id="viewProgressButton" style="display: none">View Progress</button>
+            </div>
+            <div id="progressContainer" style="display: none">
+                <p>Progress: <span id="progress">0%</span></p>
+            </div>
+        </section>
+        
+        <section class="questions" style="display: none">
+            <h2>Key Questions</h2>
+            <ol>
+                <li>
+                    What are closures in JavaScript, and how are they used?
+                    <p>Closures are functions that have access to their own scope, the outer function's scope, and the global scope. They are used for data encapsulation, privacy, and creating modular code.</p>
+                </li>
+                <li>
+                    How do promises improve asynchronous code in JavaScript?
+                    <p>Promises are objects representing the eventual completion or failure of an asynchronous operation. They make it easier to handle async code, providing a cleaner and more readable structure compared to callbacks.</p>
+                </li>
+                <li>
+                    What is async/await, and how does it simplify working with asynchronous code?
+                    <p>Async/await is a feature in JavaScript for handling asynchronous operations. It makes asynchronous code appear more like synchronous code, making it easier to read and understand.</p>
+                </li>
+                <li>
+                    How can you use JavaScript in both the front-end and back-end of web development?
+                    <p>JavaScript is a versatile language used for both front-end (browser) and back-end (server) development. Front-end frameworks like React and Vue use JavaScript extensively, while Node.js allows JavaScript to be used for server-side scripting.</p>
+                </li>
+            </ol>
+        </section>
+    </main>
+    <script src="script3.js"></script>
+    <script>
+        function toggleQuestions() {
+            const questionsSection = document.querySelector(".questions");
+            questionsSection.style.display = "block";
+
+            // Hide the "Enroll for Course" button and show the "View Progress" button
+            const enrollButton = document.getElementById("enrollButton");
+            enrollButton.style.display = "none";
+
+            const viewProgressButton = document.getElementById("viewProgressButton");
+            viewProgressButton.style.display = "inline-block";
+        }
+    </script>
+</body>
+</html>

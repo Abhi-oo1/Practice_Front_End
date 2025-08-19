@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Introduction to Web Development</title>
+    <link rel="stylesheet" type="text/css" href="s3.css">
+  <style>
+        body {
+            background-image: url('wdbg.jpg');
+            background-size: cover;
+        }
+        
+        /* Add custom styling for the "Key Questions" section */
+        .questions {
+            background-color: rgba(255, 255, 255, 0.8);
+            border: 1px solid #e1e1e1;
+            border-radius: 4px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            margin: 0 0 20px;
+            font-size: 24px;
+        }
+
+        ol {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 0 0 20px;
+        }
+
+        p {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Introduction to Web Development</h1>
+        </div>
+    </header>
+    <main>
+        <section class="course-description">
+            <h2>Course Description</h2>
+            <p>This course provides a comprehensive introduction to the fundamentals of web development. You'll gain a solid foundation in HTML, CSS, and JavaScript, the building blocks of the web. You'll explore the principles of responsive design, user experience, and best practices in web development.</p>
+        </section>
+        
+        <section class="enrollment">
+            <h2>Enroll in the Course</h2>
+            <p>Course Duration: 3 weeks</p>
+            <div id="enrollmentButtons">
+                <button id="enrollButton" onclick="toggleQuestions()">Enroll for Course</button>
+                <button id="viewProgressButton" style="display: none">View Progress</button>
+            </div>
+            <div id="progressContainer" style="display: none">
+                <p>Progress: <span id="progress">0%</span></p>
+            </div>
+        </section>
+        
+        <section class="questions" style="display: none">
+            <h2>Key Questions</h2>
+            <ol>
+                <li>
+                    What is HTML, and why is it essential for web development?
+                    <p>HTML (Hypertext Markup Language) is the standard markup language for creating web pages. It defines the structure and content of a web page. HTML is essential for web development because it allows developers to create structured, semantically meaningful web content that can be rendered in web browsers.</p>
+                </li>
+                <li>
+                    How can CSS be used to style and format web content?
+                    <p>CSS (Cascading Style Sheets) is used to control the presentation and layout of web content. It allows developers to define styles, such as colors, fonts, spacing, and positioning. CSS separates the content from its presentation, making it easier to create visually appealing web pages.</p>
+                </li>
+                <li>
+                    What role does JavaScript play in enhancing web interactivity?
+                    <p>JavaScript is a versatile scripting language used to add interactivity to web pages. It enables features like form validation, dynamic content updates, and user interactions. JavaScript is essential for creating responsive and engaging web applications.</p>
+                </li>
+                <li>
+                    Why is responsive design crucial in today's web development landscape?
+                    <p>Responsive design ensures that web content adapts to different devices and screen sizes. With the increasing use of smartphones and tablets, it's essential to provide a seamless user experience on all platforms. Responsive design improves accessibility and user satisfaction.</p>
+                </li>
+                <li>
+                    What are the best practices for optimizing web performance and user experience?
+                    <p>Optimizing web performance involves techniques like image compression, minimizing HTTP requests, and efficient code. User experience is enhanced through intuitive navigation, fast load times, and accessible content. Best practices include adhering to web standards and conducting usability testing.</p>
+                </li>
+            </ol>
+        </section>
+    </main>
+    <script src="script3.js"></script>
+    <script>
+        function toggleQuestions() {
+            const questionsSection = document.querySelector(".questions");
+            questionsSection.style.display = "block";
+
+            // Hide the "Enroll for Course" button and show the "View Progress" button
+            const enrollButton = document.getElementById("enrollButton");
+            enrollButton.style.display = "none";
+
+            const viewProgressButton = document.getElementById("viewProgressButton");
+            viewProgressButton.style.display = "inline-block";
+        }
+    </script>
+</body>
+</html>

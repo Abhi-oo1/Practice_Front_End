@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Layouts and Flexbox</title>
+    <link rel="stylesheet" type="text/css" href="s3.css">
+  <style>
+        body {
+            background-image: url('cssbg.jpg');
+            background-size: cover;
+        }
+        
+        /* Add custom styling for the "Key Questions" section */
+        .questions {
+            background-color: rgba(255, 255, 255, 0.8);
+            border: 1px solid #e1e1e1;
+            border-radius: 4px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            margin: 0 0 20px;
+            font-size: 24px;
+        }
+
+        ol {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 0 0 20px;
+        }
+
+        p {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>CSS Layouts and Flexbox</h1>
+        </div>
+    </header>
+    <main>
+        <section class="course-description">
+            <h2>Course Description</h2>
+            <p>This course is all about mastering CSS layout techniques and flexbox. You'll learn how to create responsive and flexible web layouts using CSS. Dive deep into flexbox and transform your web designs. This course is suitable for web developers and designers looking to enhance their layout skills.</p>
+        </section>
+        <section class="enrollment">
+            <h2>Enroll in the Course</h2>
+            <p>Course Duration: 3 weeks</p>
+            <div id="enrollmentButtons">
+                <button id="enrollButton" onclick="toggleQuestions()">Enroll for Course</button>
+                <button id="viewProgressButton" style="display: none">View Progress</button>
+            </div>
+            <div id="progressContainer" style="display: none">
+                <p>Progress: <span id="progress">0%</span></p>
+            </div>
+        </section>
+        <section class="questions" style="display: none">
+            <h2>Key Questions</h2>
+            <ol>
+                <li>
+                    What are CSS layouts, and why are they important for web design?
+                    <p>CSS layouts determine the structure and positioning of web page elements. They are crucial for creating responsive and visually appealing web designs.</p>
+                </li>
+                <li>
+                    How does flexbox simplify the creation of flexible and dynamic layouts?
+                    <p>Flexbox is a CSS layout model that provides an efficient way to distribute space and align items in a container, even when their size is unknown or dynamic.</p>
+                </li>
+                <li>
+                    What are some common challenges in CSS layout design, and how can flexbox address them?
+                    <p>Common challenges include centering elements, creating equal-height columns, and achieving responsive layouts. Flexbox offers solutions to these challenges.</p>
+                </li>
+                <li>
+                    What is the difference between CSS Grid and Flexbox, and when should each be used?
+                    <p>CSS Grid is designed for two-dimensional layouts, while Flexbox is for one-dimensional layouts. Use CSS Grid for grid-based layouts and Flexbox for distributing items along a single axis.</p>
+                </li>
+            </ol>
+        </section>
+    </main>
+    <script src="script3.js"></script>
+    <script>
+        function toggleQuestions() {
+            const questionsSection = document.querySelector(".questions");
+            questionsSection.style.display = "block";
+
+            // Hide the "Enroll for Course" button and show the "View Progress" button
+            const enrollButton = document.getElementById("enrollButton");
+            enrollButton.style.display = "none";
+
+            const viewProgressButton = document.getElementById("viewProgressButton");
+            viewProgressButton.style.display = "inline-block";
+        }
+    </script>
+</body>
+</html>
